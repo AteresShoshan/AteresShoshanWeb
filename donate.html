@@ -73,6 +73,7 @@ a{text-decoration:none;color:inherit}
   background:var(--concord);transition:width .25s;
 }
 .nav-links a:hover{color:var(--concord)}
+.nav-links a[aria-current="page"]{color:var(--concord);font-weight:600}
 .nav-links a:hover::after{width:100%}
 .nav-cta{
   background:var(--concord)!important;color:#fff!important;
@@ -608,11 +609,12 @@ footer{background:var(--concord-dark);padding:48px 36px 28px;text-align:center}
       </div>
     </a>
     <div class="nav-links">
-      <a href="index.html#mission">Our Mission</a>
-      <a href="index.html#approach">Approach</a>
-      <a href="staff.html">Our Leadership</a>
-      <a href="donate.html">Give</a>
-      <a href="index.html#faq">FAQ</a>
+      <a href="mission.html">Our Mission</a>
+      <a href="approach.html">Approach</a>
+      <a href="ptach.html">P'TACH</a>
+      <a href="staff.html">Leadership</a>
+      <a href="donate.html" aria-current="page">Give</a>
+      <a href="index.html#contact">Contact</a>
       <a href="https://forms.gle/Gp3mHpLJCHKNXR8n8" target="_blank" class="nav-cta">Apply Now</a>
     </div>
     <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -730,6 +732,7 @@ footer{background:var(--concord-dark);padding:48px 36px 28px;text-align:center}
   </div>
 </section>
 
+<!-- HIDDEN FAQ: to show it again, delete this line and the closing arrow line after the FAQ section
 <section class="don-section">
   <div class="don-in">
     <h2>Questions About Giving</h2>
@@ -754,6 +757,7 @@ footer{background:var(--concord-dark);padding:48px 36px 28px;text-align:center}
     </div>
   </div>
 </section>
+-->
 
 <section class="don-section">
   <div class="don-in" style="text-align:center">
@@ -774,12 +778,13 @@ footer{background:var(--concord-dark);padding:48px 36px 28px;text-align:center}
     <div class="ft-name">Ateres Shoshana</div>
     <div class="ft-ptach">A Project of P&#x27;TACH</div>
     <div class="ft-links">
-      <a href="index.html#mission">Our Mission</a>
-      <a href="index.html#approach">Approach</a>
-      <a href="staff.html">Our Leadership</a>
+      <a href="mission.html">Our Mission</a>
+      <a href="approach.html">Approach</a>
+      <a href="ptach.html">P'TACH</a>
+      <a href="staff.html">Leadership</a>
       <a href="donate.html">Give</a>
-      <a href="index.html#faq">FAQ</a>
       <a href="index.html#contact">Contact</a>
+      <a href="https://forms.gle/Gp3mHpLJCHKNXR8n8" target="_blank">Apply Now</a>
     </div>
     <div class="ft-line"></div>
     <div class="ft-copy">Ateres Shoshana &middot; A Project of P&#x27;TACH &middot; Queens, New York</div>
